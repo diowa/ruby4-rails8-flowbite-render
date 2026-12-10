@@ -14,7 +14,7 @@
   "devDependencies": {
     "@stylistic/stylelint-plugin": "^6.0.1",
     "oxlint": "^1.96.0",
-    "stylelint": "^18.0.0",
+    "stylelint": "^18.2.0",
     "stylelint-order": "^9.0.0"
   },
   "browserslist": [
