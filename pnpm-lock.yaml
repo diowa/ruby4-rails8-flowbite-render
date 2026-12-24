@@ -9,8 +9,8 @@ importers:
   .:
     devDependencies:
       '@stylistic/stylelint-plugin':
-        specifier: ^6.0.2
-        version: 6.0.2(stylelint@18.2.0)
+        specifier: ^6.1.0
+        version: 6.1.0(stylelint@18.2.0)
       oxlint:
         specifier: ^1.98.0
         version: 1.98.0
@@ -181,8 +181,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@stylistic/stylelint-plugin@6.0.2':
-    resolution: {integrity: sha512-ltuxXuCPciwRr0/GMm9B6Ak+/fpLQAcAUWgxVriJeR80l9pBuTKTWpDNy8WYhE8iEWbyFTikEzbl8D/gIuIu0w==}
+  '@stylistic/stylelint-plugin@6.1.0':
+    resolution: {integrity: sha512-M6uZ0X2f+tfWBSF4Mk68ElZSNIdELvZEJH45/byADuDzkZTU5jUh2K04iYwrY8nEWU/zDyrka25QlnQb3DVhRQ==}
     peerDependencies:
       stylelint: ^18.1.0
 
@@ -398,7 +398,7 @@ snapshots:
   '@oxlint/binding-win32-x64-msvc@1.98.0':
     optional: true
 
-  '@stylistic/stylelint-plugin@6.0.2(stylelint@18.2.0)':
+  '@stylistic/stylelint-plugin@6.1.0(stylelint@18.2.0)':
     dependencies:
       '@csstools/css-parser-algorithms': 4.0.3(@csstools/css-tokenizer@4.0.3)
       '@csstools/css-tokenizer': 4.0.3
