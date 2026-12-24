@@ -13,7 +13,7 @@
   },
   "devDependencies": {
     "@stylistic/stylelint-plugin": "^6.0.2",
-    "oxlint": "^1.97.0",
+    "oxlint": "^1.98.0",
     "stylelint": "^18.2.0",
     "stylelint-order": "^9.0.0"
   },
