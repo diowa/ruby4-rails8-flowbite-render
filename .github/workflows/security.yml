@@ -3,6 +3,7 @@ name: Security Audits
 on:
   schedule:
     - cron: '30 8 * * 5'
+  workflow_dispatch:
 
 permissions:
   contents: read
@@ -86,6 +87,5 @@ jobs:
         uses: actions/setup-node@v7.2.0
         with:
           node-version-file: '.node-version'
-          cache: 'pnpm'
       - name: Scan for security vulnerabilities in JavaScript dependencies
         run: pnpm audit
